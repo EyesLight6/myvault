@@ -1,0 +1,55 @@
+{
+  "colorCombos": [],
+  "fileColors": [],
+  "hierarchyEnabled": false,
+  "hierarchyFontColor": "",
+  "hierarchyBgColor": "",
+  "regexRules": [
+    {
+      "id": "c2d062e4-dafb-4ef5-9531-44c37559f6e3",
+      "name": "New rule",
+      "pattern": "^Very easy",
+      "fontColor": "#38d1e5",
+      "bgColor": "",
+      "appliesTo": "both",
+      "applyToTab": true
+    },
+    {
+      "id": "6b0ebe98-86c5-4cd5-aa36-95bd159475d5",
+      "name": "New rule",
+      "pattern": "^Medium",
+      "fontColor": "#ebfe00",
+      "bgColor": "",
+      "appliesTo": "both",
+      "applyToTab": true
+    },
+    {
+      "id": "641ee150-359e-42f2-b43d-2573ea588381",
+      "name": "New rule",
+      "pattern": "^Hard",
+      "fontColor": "#f55600",
+      "bgColor": "",
+      "appliesTo": "both",
+      "applyToTab": true
+    },
+    {
+      "id": "481de994-02a3-488b-b745-7c748a7e0581",
+      "name": "New rule",
+      "pattern": "^Very hard",
+      "fontColor": "#ff0000",
+      "bgColor": "",
+      "appliesTo": "both",
+      "applyToTab": true
+    },
+    {
+      "id": "461c9a3a-a5d3-4caf-a5ad-3bff2ba05473",
+      "name": "New rule",
+      "pattern": "^Easy",
+      "fontColor": "#4dda10",
+      "bgColor": "",
+      "appliesTo": "both"
+    }
+  ],
+  "yamlRules": [],
+  "conditionalRules": []
+}

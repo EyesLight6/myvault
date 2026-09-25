@@ -1,0 +1,442 @@
+{
+  "main": {
+    "id": "3090e94db3d5fe7b",
+    "type": "split",
+    "children": [
+      {
+        "id": "5e2ee7e287e30532",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "db52ae403efc643f",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vista gráfica"
+            }
+          },
+          {
+            "id": "f94902e3bd1466cc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Network fundamentals/Network types.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Network types"
+            }
+          },
+          {
+            "id": "5688a4ea0df209e8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Network fundamentals/WPAN.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "WPAN"
+            }
+          },
+          {
+            "id": "51da991c642874a0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Network fundamentals/GAN.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "GAN"
+            }
+          },
+          {
+            "id": "3069b59c81ccbc60",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Network fundamentals/Modelo OSI y TCP_IP.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Modelo OSI y TCP_IP"
+            }
+          },
+          {
+            "id": "54d0991e7f1f151b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Network fundamentals/IPv4.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "IPv4"
+            }
+          },
+          {
+            "id": "6b8e2de17acbedec",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Network fundamentals/Subnet Mask.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Subnet Mask"
+            }
+          },
+          {
+            "id": "b0a22f3b5288234e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Network fundamentals/Network and Gateway Addresses.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Network and Gateway Addresses"
+            }
+          },
+          {
+            "id": "cdb9e91aba4cc527",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Network fundamentals/Broadcast adress.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Broadcast adress"
+            }
+          },
+          {
+            "id": "c83114d3f249be1c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Network fundamentals/Binary system.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Binary system"
+            }
+          },
+          {
+            "id": "e1f187a50a7c8a51",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Network fundamentals/Broadcast adress.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Broadcast adress"
+            }
+          },
+          {
+            "id": "8c07b7a5ddba2594",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Network fundamentals/Subnetting.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Subnetting"
+            }
+          },
+          {
+            "id": "a4595162f03d51a9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Network fundamentals/MAC address.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "MAC address"
+            }
+          },
+          {
+            "id": "1efeaf5ee0fd3707",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Witreups/Echoctf/Flanders.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Flanders"
+            }
+          },
+          {
+            "id": "7f9e298baec7f2e2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Witreups/Dockerlabs/Obsession/Obsession.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Obsession"
+            }
+          },
+          {
+            "id": "fd07c9d66939d92e",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Witreups/Dockerlabs/Very easy/Vacaciones/Pagina_inspeccion.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pagina_inspeccion"
+            }
+          }
+        ],
+        "currentTab": 15
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "37a85f9e011bc909",
+    "type": "split",
+    "children": [
+      {
+        "id": "bc894ef95be5f293",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b565d676c15d622d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "66874824b31af2ec",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "93c8f0b8907fed35",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f6d69c549865d494",
+    "type": "split",
+    "children": [
+      {
+        "id": "792613848696eefd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7289c20573d2a09f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Network/Network fundamentals.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "002ebcbfacc75b51",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Network/Network fundamentals.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "ab13eddcd9199413",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "5f2b08620c27b783",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "bed4d11497af9f06",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Network/Network fundamentals.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false,
+      "obsidian42-brat:BRAT": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false
+    }
+  },
+  "active": "b565d676c15d622d",
+  "lastOpenFiles": [
+    "Witreups/Dockerlabs/Very easy/Vacaciones/Pagina_inspeccion.png",
+    "frvbb.md",
+    "Witreups/Dockerlabs/Very easy/Vacaciones/Pagina_blanco.png",
+    "Witreups/Dockerlabs/Very easy/Obsession/Segunda pagina.png",
+    "Witreups/Dockerlabs/Very easy/Obsession/Primera pagina.png",
+    "Witreups/Echoctf/Easy/Flanders/Easy - Flanders.md",
+    "Very hard.md",
+    "Witreups/Dockerlabs/Very easy/Obsession/Very easy - Obsession.md",
+    "Medium",
+    "Hard",
+    "Very easy",
+    "Very hard",
+    "Easy.md",
+    "Very easy",
+    "Easy",
+    "Medium",
+    "Hard",
+    "Very hard",
+    "Very easy.md",
+    "Medium.md",
+    "Hard.md",
+    "Witreups/Echoctf/Easy",
+    "easy.md",
+    "Witreups/Echoctf/Very easy.md",
+    "Hard - tes.md",
+    "Medium - test2.md",
+    "Medium -Test.md",
+    "Hard - test.md",
+    "Witreups/Dockerlabs/Very easy/Vacaciones/Very easy - Vacaciones.md",
+    "Network fundamentals/MAN.md",
+    "Network fundamentals/WLAN & LAN.md",
+    "Network fundamentals/Modelo OSI y TCP_IP.md",
+    "Network fundamentals/Proxies.md",
+    "Network fundamentals/Pasted image 20260922122110.png",
+    "Network fundamentals/Subnetting.md",
+    "Network fundamentals/WPAN.md",
+    "Pasted image 20260924164334.png",
+    "Primera.md",
+    "Network fundamentals/Subnet Mask.md",
+    "Network fundamentals/GAN.md",
+    "Network fundamentals/MAC address.md"
+  ]
+}

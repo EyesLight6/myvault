@@ -1,0 +1,2 @@
+Esto es una red mundial como lo es el internet. Pero internet no es la unica de este tipo. Algunas empresas que tienen actividad internacional tienen redes con varias WANs aisladas y conectan las maquinas de la empresa en todo el mundo. 
+Estas utilizan infrestructura de fibra de vidrio de las redes de area amplia y las interconectan mediante cables submarinos internaciones o bien por satelite
