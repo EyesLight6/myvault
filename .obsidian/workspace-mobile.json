@@ -13,10 +13,10 @@
             "state": {
               "type": "image",
               "state": {
-                "file": "Witreups/Dockerlabs/Very easy/Obsession/Primera pagina.png"
+                "file": "Network fundamentals/Pasted image 20260922122110.png"
               },
               "icon": "lucide-image",
-              "title": "Primera pagina"
+              "title": "Pasted image 20260922122110"
             }
           }
         ]
@@ -171,10 +171,18 @@
   },
   "active": "0133b47956198a7c",
   "lastOpenFiles": [
+    "Network fundamentals/Modelo OSI y TCP_IP.md",
+    "Witreups/Dockerlabs/Very easy/Tproot/Very easy - Tproot.md",
+    "Witreups/Dockerlabs/Very easy/Tproot",
+    "etc.md",
+    "Network fundamentals/Pasted image 20260922122110.png",
+    "Network fundamentals/Network and Gateway Addresses.md",
+    "Network fundamentals/Subnet Mask.md",
+    "Network fundamentals/Network types.md",
+    "Witreups/Dockerlabs/Very easy/Obsession/Primera pagina.png",
     "Witreups/Dockerlabs/Very easy/Vacaciones/Pagina_blanco.png",
     "Witreups/Dockerlabs/Very easy/Vacaciones/Pagina_inspeccion.png",
     "Witreups/Dockerlabs/Very easy/Vacaciones/Very easy - Vacaciones.md",
-    "Witreups/Dockerlabs/Very easy/Obsession/Primera pagina.png",
     "Witreups/Dockerlabs/Very easy/Obsession/Segunda pagina.png",
     "Segunda pagina.png",
     "Witreups/Dockerlabs/Very easy/Obsession/Very easy - Obsession.md",

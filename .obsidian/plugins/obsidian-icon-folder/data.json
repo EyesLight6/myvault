@@ -17,76 +17,76 @@
         "rule": "^Very easy",
         "icon": "RiFileLine",
         "for": "files",
-        "order": 2,
+        "order": 1,
         "color": "#17c7d3"
-      },
-      {
-        "rule": ".*\\.(png|jpg|jpeg|gif|svg)$",
-        "icon": "RiFileImageLine",
-        "for": "everything",
-        "order": 0
       },
       {
         "rule": "^Very easy",
         "icon": "LiFolder",
         "for": "folders",
-        "order": 3,
+        "order": 2,
         "color": "#38d1e5"
       },
       {
         "rule": "^Easy",
         "icon": "RiFileLine",
         "for": "files",
-        "order": 3,
+        "order": 2,
         "color": "#23c417"
       },
       {
         "rule": "^Easy",
         "icon": "LiFolder",
         "for": "folders",
-        "order": 4,
+        "order": 3,
         "color": "#23c417"
       },
       {
         "rule": "^Medium",
         "icon": "RiFileLine",
         "for": "files",
-        "order": 5,
+        "order": 4,
         "color": "#ffea00"
       },
       {
         "rule": "^Medium",
         "icon": "LiFolder",
         "for": "folders",
-        "order": 6,
+        "order": 5,
         "color": "#ffea00"
       },
       {
         "rule": "^Hard",
         "icon": "RiFileLine",
         "for": "files",
-        "order": 7,
+        "order": 6,
         "color": "#f55600"
       },
       {
         "rule": "^Hard",
         "icon": "LiFolder",
         "for": "folders",
-        "order": 8,
+        "order": 7,
         "color": "#f55600"
       },
       {
         "rule": "^Very hard",
         "icon": "RiFileLine",
         "for": "files",
-        "order": 9,
+        "order": 8,
         "color": "#ff0000"
+      },
+      {
+        "rule": ".*\\.(png|jpg|jpeg|gif|svg)$",
+        "icon": "RiFileImageLine",
+        "for": "everything",
+        "order": 10
       },
       {
         "rule": "^Very hard",
         "icon": "LiFolder",
         "for": "folders",
-        "order": 10,
+        "order": 9,
         "color": "#ff0000"
       },
       {
