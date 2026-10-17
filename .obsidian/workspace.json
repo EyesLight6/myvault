@@ -4,259 +4,135 @@
     "type": "split",
     "children": [
       {
-        "id": "5e2ee7e287e30532",
+        "id": "1f5dabb1a0401e49",
         "type": "tabs",
         "children": [
           {
-            "id": "db52ae403efc643f",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Vista gráfica"
-            }
-          },
-          {
-            "id": "f94902e3bd1466cc",
+            "id": "614129c3e839f844",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Network fundamentals/Network types.md",
+                "file": "Network fundamentals/Criptografía.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Network types"
+              "title": "Criptografía"
             }
           },
           {
-            "id": "5688a4ea0df209e8",
+            "id": "c1b33f3dd1766ac1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Network fundamentals/WPAN.md",
+                "file": "Portswigger/Inyección SQL.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "WPAN"
+              "title": "Inyección SQL"
             }
           },
           {
-            "id": "51da991c642874a0",
+            "id": "c896982544eaf676",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Network fundamentals/GAN.md",
+                "file": "smithers.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "GAN"
+              "title": "smithers"
             }
           },
           {
-            "id": "3069b59c81ccbc60",
+            "id": "dbc2ddda6b7a87ed",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Network fundamentals/Modelo OSI y TCP_IP.md",
+                "file": "Echoctf/Writeups/Easy/Smithers/Easy-Smither.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Modelo OSI y TCP_IP"
+              "title": "Easy-Smither"
             }
           },
           {
-            "id": "54d0991e7f1f151b",
+            "id": "02afd8a072a50668",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Network fundamentals/IPv4.md",
+                "file": "HTTP.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "IPv4"
+              "title": "HTTP"
             }
           },
           {
-            "id": "6b8e2de17acbedec",
+            "id": "dd459c42970e4313",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Network fundamentals/Subnet Mask.md",
+                "file": "HTTPS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Subnet Mask"
+              "title": "HTTPS"
             }
           },
           {
-            "id": "b0a22f3b5288234e",
+            "id": "b7cfdae1a2f8d1e1",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Pasted image 20261014122151.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20261014122151"
+            }
+          },
+          {
+            "id": "c9023ea322527180",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Network fundamentals/Network and Gateway Addresses.md",
+                "file": "Aplicaciones Web - Estructura y Seguridad.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Network and Gateway Addresses"
+              "title": "Aplicaciones Web - Estructura y Seguridad"
             }
           },
           {
-            "id": "cdb9e91aba4cc527",
+            "id": "897f6fb78c7fbf0b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Network fundamentals/Broadcast adress.md",
+                "file": "Proxys.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Broadcast adress"
-            }
-          },
-          {
-            "id": "c83114d3f249be1c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Network fundamentals/Binary system.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Binary system"
-            }
-          },
-          {
-            "id": "e1f187a50a7c8a51",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Network fundamentals/Broadcast adress.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Broadcast adress"
-            }
-          },
-          {
-            "id": "8c07b7a5ddba2594",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Network fundamentals/Subnetting.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Subnetting"
-            }
-          },
-          {
-            "id": "a4595162f03d51a9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Network fundamentals/MAC address.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "MAC address"
-            }
-          },
-          {
-            "id": "1efeaf5ee0fd3707",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Witreups/Echoctf/Flanders.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Flanders"
-            }
-          },
-          {
-            "id": "7f9e298baec7f2e2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Witreups/Dockerlabs/Obsession/Obsession.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Obsession"
-            }
-          },
-          {
-            "id": "fd07c9d66939d92e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Witreups/Dockerlabs/Very easy/Obsession/Very easy - Obsession.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Very easy - Obsession"
-            }
-          },
-          {
-            "id": "aaff324ab5936198",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Witreups/Dockerlabs/Very easy/Obsession/Very easy - Obsession.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Very easy - Obsession"
-            }
-          },
-          {
-            "id": "6f8b5f3e681468df",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Witreups/Dockerlabs/Very easy/BorazuwarahCTF/Very easy - BorazuwarahCTF.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Very easy - BorazuwarahCTF"
+              "title": "Proxys"
             }
           }
         ],
-        "currentTab": 17
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -318,7 +194,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 267.5
   },
   "right": {
     "id": "f6d69c549865d494",
@@ -424,49 +300,53 @@
       "obsidian42-brat:BRAT": false
     }
   },
-  "active": "6f8b5f3e681468df",
+  "active": "897f6fb78c7fbf0b",
   "lastOpenFiles": [
-    "Witreups/Dockerlabs/Very easy/BorazuwarahCTF/huevo_kinder.png",
-    "Witreups/Dockerlabs/Very easy/BorazuwarahCTF/Very easy - BorazuwarahCTF.md",
-    "Witreups/Dockerlabs/Very easy/Obsession/Very easy - Obsession.md",
-    "Witreups/Dockerlabs/Very easy/BorazuwarahCTF",
-    "Witreups/Dockerlabs/Very easy/Tproot/Very easy - Tproot.md",
-    "Witreups/Dockerlabs/Very easy/Vacaciones/Very easy - Vacaciones.md",
-    "Witreups/Dockerlabs/Very easy/Vacaciones/Pagina_inspeccion.png",
-    "Witreups/Dockerlabs/Tproot/Very easy - Tproot",
-    "Witreups/Dockerlabs/Very easy/Tproot",
-    "frvbb.md",
-    "Witreups/Dockerlabs/Very easy/Vacaciones/Pagina_blanco.png",
-    "Witreups/Dockerlabs/Very easy/Obsession/Segunda_pagina.png",
-    "Witreups/Dockerlabs/Very easy/Obsession/Primera_pagina.png",
-    "Witreups/Echoctf/Easy/Flanders/Easy - Flanders.md",
-    "Very hard.md",
-    "Medium",
-    "Hard",
-    "Very easy",
-    "Very hard",
-    "Easy.md",
-    "Very easy",
-    "Easy",
-    "Medium",
-    "Very easy.md",
-    "Medium.md",
-    "Hard.md",
-    "easy.md",
-    "Witreups/Echoctf/Very easy.md",
-    "Hard - tes.md",
-    "Medium - test2.md",
-    "Medium -Test.md",
-    "Hard - test.md",
-    "Network fundamentals/MAN.md",
-    "Network fundamentals/WLAN & LAN.md",
-    "Network fundamentals/Modelo OSI y TCP_IP.md",
-    "Network fundamentals/Proxies.md",
-    "Network fundamentals/Pasted image 20260922122110.png",
-    "Network fundamentals/Subnetting.md",
-    "Network fundamentals/WPAN.md",
-    "Pasted image 20260924164334.png",
-    "Primera.md",
-    "Network fundamentals/Subnet Mask.md"
+    "Aplicaciones Web - Estructura y Seguridad.md",
+    "Proxys.md",
+    "transf_htttps.png",
+    "Web application.md",
+    "Sin confirmar 568338.crdownload",
+    "Pasted image 20261014122151.png",
+    "Peticion_http.png",
+    "transf_http.png",
+    "HTTP y cURL.md",
+    "Codigos y metodos HTTP.md",
+    "HTTP.md",
+    "HTTPS.md",
+    "Peticiones y respuestas HTTP.md",
+    "Sin confirmar 609366.crdownload",
+    "cURL commands.md",
+    "Cabeceras-HTTP.md",
+    "Sin confirmar 184659.crdownload",
+    "Echoctf/Writeups/Easy/Smithers/Easy-Smither.md",
+    "Network fundamentals/IPv4.md",
+    "smithers.md",
+    "Dockerlabs/Writeups/Very easy/Hedgehog/Very easy - Hegdehog.md",
+    "Echoctf/Writeups/Easy/Smithers/Sin confirmar 981463.crdownload",
+    "Echoctf/Writeups/Easy/Smithers/Easy - Smither.md",
+    "Dockerlabs/Writeups/Very easy/Vacaciones/Very easy - Vacaciones.md",
+    "Dockerlabs/Writeups/Very easy/Tproot/Very easy - Tproot.md",
+    "Dockerlabs/Writeups/Very easy/BorazuwarahCTF/Very easy - BorazuwarahCTF.md",
+    "Echoctf/Writeups/Easy/Smithers/update_page.png",
+    "Echoctf/Writeups/Easy/Smithers/page.png",
+    "Echoctf/Writeups/Easy/Smithers/excute_exploit.png",
+    "Echoctf/Writeups/Easy/Smithers/msf_console.png",
+    "Echoctf/Writeups/Easy/Smithers",
+    "Dockerlabs/Writeups/Very easy/Obsession/Very easy - Obsession.md",
+    "Sin confirmar 287765.crdownload",
+    "Echoctf/Writeups/Easy/Flanders/Easy - Flanders.md",
+    "Portswigger/Inyección SQL Ciega (Blind).md",
+    "Portswigger/Inyección SQL.md",
+    "Portswigger/Recuperación de datos de otras tablas de bases de datos.md",
+    "Portswigger/Sin confirmar 42887.crdownload",
+    "Portswigger/Sin confirmar 885112.crdownload",
+    "Portswigger/Sin confirmar 784290.crdownload",
+    "Portswigger/SQL Injection.md",
+    "Portswigger/Sin confirmar 432905.crdownload",
+    "Network fundamentals/Criptografía.md",
+    "Network fundamentals/Conexiones TCP-UDP.md",
+    "Dockerlabs/Writeups/Very easy/Hedgehog/pagina_tails.png",
+    "Dockerlabs/Writeups/Very easy/BorazuwarahCTF/huevo_kinder.png"
   ]
 }

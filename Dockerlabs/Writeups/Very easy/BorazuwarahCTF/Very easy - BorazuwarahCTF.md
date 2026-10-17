@@ -1,6 +1,5 @@
 
 **IP objetivo:** `172.17.0.2`
-
 ## 1. Reconocimiento (Nmap)
 
 Se realiza un escaneo de puertos junto con la detección de versión de los servicios activos:

@@ -1,5 +1,6 @@
 {
   "theme": "obsidian",
-  "accentColor": "#bc3434",
-  "cssTheme": "Soothe"
+  "accentColor": "",
+  "cssTheme": "Soothe",
+  "baseFontSizeAction": false
 }
