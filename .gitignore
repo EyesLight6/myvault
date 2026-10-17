@@ -1,0 +1,6 @@
+.trash/
+.thumbcache_idx_*
+*.sync-conflict-*
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/icons/*.zip
