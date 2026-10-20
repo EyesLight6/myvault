@@ -28,3 +28,85 @@ Por eso es esencial saber configurar y usar estas herramientas
 
 ## Interceptar respuestas
 
+Asi como podemos interceptar solicitudes igual podemos interceptar las respuestas esto nos beneficia de una manera que al hacerlo obtenemos su codigo fuente que ni esto no esta sanitizado podemos modificar y enviar estan cdonsulta nuevamente y lo que hayamos cambiado se reflejera en la aplicaciones web; en el ejemplo que hacemos modificamos el campo donde solo podemos poner numero del 1 - 255 al modificarlo podemos poner texto y tambien definir cuanta longitud tendra esa cadena
+
+## Automatizacion
+
+Tambien podemos automatizar estp ya que burp nos ofrece esta herramienta la cual esta en el menu de proxy: HTTP match and replace rules
+
+En el cual se nos desplegara un cuadro en el que pondremos type, el match (regla) y el replace
+
+Esto nos permite cambiar desde cabeceras de request hasta tambien cambiar valores en las responses que interceptemos, ejemplos de los tipos y su fuincionalidad:
+
+| Tipo                | Dónde busca                     | Ejemplo de uso típico                              |
+| ------------------- | ------------------------------- | -------------------------------------------------- |
+| Request header      | Headers de la petición          | Inyectar/cambiar un Cookie o header custom         |
+| Request body        | Cuerpo completo de la petición  | Modificar cualquier parte del payload enviado      |
+| Response header     | Headers de la respuesta         | Quitar headers de seguridad (CSP, X-Frame-Options) |
+| Response body       | Cuerpo completo de la respuesta | Habilitar campos deshabilitados, mostrar ocultos   |
+| Request param name  | Solo el nombre de un parámetro  | Renombrar un parámetro automáticamente             |
+| Request param value | Solo el valor de un parámetro   | Tu caso: inyectar `;ls;` en el valor de `ip`       |
+| Request first line  | Método/ruta/versión HTTP        | Redirigir automáticamente a otra ruta              |
+
+Ejemplos de uso:
+
+Inyección de comando en el parámetro `ip`
+- **Tipo de Coincidencia:** `Request param value`
+- **Coincidencia con Regex:** `True`
+- **Cadena de Coincidencia:** `^(\d+)$`
+- **Cadena de Reemplazo:** `$1;ls;`
+- **Habilitar:** `True`
+
+Cambiar tipo de entrada a texto:  
+- `Tipo de Coincidencia`: `Response Body String`.  
+- `Coincidencia con Regex`: `False`.  
+- `Cadena de Coincidencia`: `type="number"`.  
+- `Cadena de Reemplazo`: `type="text"`.  
+- `Habilitar`: `True`.  
+  
+Cambiar longitud máxima a 100:  
+- `Tipo de Coincidencia`: `Response Body String`.  
+- `Coincidencia con Regex`: `False`.  
+- `Cadena de Coincidencia`: `maxlength="3"`.  
+- `Cadena de Reemplazo`: `maxlength="100"`.  
+- `Habilitar`: `True`.
+
+Asi podemos ir jugando con diferentes cosas de las request y responses
+
+
+## Repeater 
+
+Esta herramienta que nos afrece burp permite reenviar cualquier solicitud que este en nuestro HTTP History y desde el repetaer modificarla sin necesidad de estar enviando cada una a la vez
+
+En el ejercicio nos piden explorar la solicitud ;ls que hicimos de command injection para buscar otra flag y jugando con el repeater y usando algunos comandos nuevos hacemos busqueda
+
+;grep -rliI "HTB{" /home /root /tmp /var /opt / 2>/dev/null;
+
+lo que hace este command injection es que busca algo relacionado con el texto puesto entre comillas, esto nos arroja 2 archivos .txt y solo es cuestion de leerlos con el comando cat
+
+
+## Codificacion/Decodificacion
+
+Aveces tendremos que codificar algunas solicitudes para que el servidor web las reconozca al igual que decodificarlas a texto plano cuando nos llegue una response
+
+Codificacion url
+
+Es esencial que las cabeceras esten codificadas en este formato ya que de lo contrario nos podrian mandar algun error el servidor de respuestas, unos caracteres clave son 
+
+- `Espacios`: Pueden indicar el final de los datos de la solicitud si no se codifican
+- `&`: De lo contrario, se interpreta como un delimitador de parámetros
+- `#`: De lo contrario, se interpreta como un identificador de fragmento
+
+Decodificacion 
+
+Esto nos ayuda a volver algo que es codificado en algo no legible para nosotros, burp ofrece un decoder que nos pueda ayudar pero no con todos solo con algunos 
+
+- HTML
+- Unicode
+- Base64
+- ASCII hex
+
+Codificacion
+
+Esto nos ayuda para dejar una consulta tal cual la hagarramos, supongamos que tenemos un cookie codificada, la volvemos a texto plano le movemos datos para que reconozca como admin y al volver a codificarla y mandar como request tendriamos sesion de admin
+
