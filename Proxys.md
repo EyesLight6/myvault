@@ -110,3 +110,6 @@ Codificacion
 
 Esto nos ayuda para dejar una consulta tal cual la hagarramos, supongamos que tenemos un cookie codificada, la volvemos a texto plano le movemos datos para que reconozca como admin y al volver a codificarla y mandar como request tendriamos sesion de admin
 
+## Intruder
+
+Esta es otra herramienta que nos da el burpsuite este es un fuzzers que nos sirve para fuerza bruta, enumeracion y fuzzing web solo tenemos que asignar nuestras posiciones (objetivo) y cargar o agregar los payloads que probaremos y burpsuite lanzara un ataque a estos para comprobar cada payload cargado funcione, tambien podemos hacer un filtro u buscar respuestas de codigo exactas y asi buscar lo que queramos mas facil 
