@@ -36,11 +36,11 @@ Puertos encontrados:
 
 A continuación se examina el contenido de la página alojada en el puerto 80:
 
-![Pagina_blanco](Pagina_blanco.png)
+![Pagina_blanco](Dockerlabs/Writeups/Very%20easy/Vacaciones/Imagenes/Pagina_blanco.png)
 
 Se observa únicamente una página en blanco; sin embargo, al inspeccionar el código fuente se encuentra lo siguiente:
 
-![Pagina_inspeccion](Pagina_inspeccion.png)
+![Pagina_inspeccion](Dockerlabs/Writeups/Very%20easy/Vacaciones/Imagenes/Pagina_inspeccion.png)
 
 ```
 De: Juan

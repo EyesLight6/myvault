@@ -5,5 +5,7 @@
   "obsidian-list-callouts",
   "obsidian-git",
   "table-editor-obsidian",
-  "templater-obsidian"
+  "templater-obsidian",
+  "autocorrect-es",
+  "obsidian-excalidraw-plugin"
 ]

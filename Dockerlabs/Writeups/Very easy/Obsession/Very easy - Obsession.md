@@ -21,9 +21,9 @@ Puertos encontrados:
 
 El servicio HTTP muestra una página inicial que enlaza a una segunda página. No se encuentra nada relevante a simple vista, salvo un detalle interesante: se repite el mismo nombre de usuario en todo el sitio.
 
-![Primera_pagina](Primera_pagina.png)
+![Primera_pagina](Dockerlabs/Writeups/Very%20easy/Obsession/Imagenes/Primera_pagina.png)
 
-![Segunda_pagina](Segunda_pagina.png)
+![Segunda_pagina](Dockerlabs/Writeups/Very%20easy/Obsession/Imagenes/Segunda_pagina.png)
 
 ## 3. FTP anónimo
 

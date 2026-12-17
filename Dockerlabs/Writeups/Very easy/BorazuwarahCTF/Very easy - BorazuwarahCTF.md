@@ -30,7 +30,7 @@ Se identifican dos servicios activos: SSH y un sitio web alojado en el puerto 80
 
 Al revisar la página, se encuentra la siguiente imagen:
 
-![huevo_kinder](huevo_kinder.png)
+![huevo_kinder](Dockerlabs/Writeups/Very%20easy/BorazuwarahCTF/Imagenes/huevo_kinder.png)
 
 La inspección visual de la página no revela nada relevante ni fuera de lo común. Sin embargo, se descarga la imagen y se analiza mediante metadatos:
 

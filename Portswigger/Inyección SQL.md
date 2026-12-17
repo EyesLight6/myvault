@@ -172,3 +172,5 @@ La consulta devuelve el usuario cuyo `username` es `administrator` y registra al
 - **Validar y filtrar** la entrada como defensa adicional, no como única medida.
 - Aplicar el **principio de mínimo privilegio** a la cuenta de base de datos que usa la aplicación.
 - Evitar mostrar **errores detallados** de la base de datos al usuario.
+
+
